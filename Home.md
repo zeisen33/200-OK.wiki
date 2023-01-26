@@ -1,1 +1,1 @@
-Welcome to the FSP wiki!
+Welcome to the Full-Stack Project wiki!
