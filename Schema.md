@@ -1,10 +1,10 @@
-Schema
+# Schema
 
-Tables
+## Tables
 
 
 
-Users
+### Users
 
 id: bigint, primary key
 
@@ -21,7 +21,7 @@ updated_at: datetime, present
 
 
 
-Questions
+### Questions
 
 id: bigint, primary key
 
@@ -37,7 +37,7 @@ updated_at: datetime, present
 
 
 
-Answers
+### Answers
 
 id: bigint, primary key
 
@@ -51,7 +51,7 @@ updated_at: datetime, present
 
 
 
-Comments
+### Comments
 
 id: bigint, primary key
 
@@ -65,7 +65,7 @@ updated_at: datetime, present
 
 
 
-Votes
+### Votes
 
 id: bigint, primary key
 
