@@ -20,16 +20,22 @@
 
 ### 4. Answers
   * Signed in users can answer questions. Answers have a long text body and can include code snippets.
-  * Answers can be read by anyone 
+  * Answers can be read by anyone, up or down voted by anyone signed in, and created, updated, and deleted by the creating user (CRUD).
+  * Answers can be accepted as the solution by the asking user. Every answer can have at most one solution.
+
+### 5. Search Bar
+  * Users, signed in or not, can read any question. Users can use the search bar to find relevant questions.
+  * Search results are questions and by default sorted by relevance.
+  * Users can opt to sort questions by relevance, date (newest first), vote total (highest first), and whether the asking user has accepted a solution.
+
+
 
 3. Production ReadMe (1/4 days)
 
 
-5. Users can write a an answer to a question and edit/delete their answer (2 days)
 
 6. Users can vote on answers (2 days)
 
-7. Users can search for questions (2 days)
 
 Possible extras:
 1. Users can comment on questions and answers 
