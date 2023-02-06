@@ -54,6 +54,7 @@
 |id|bigint|primary key, not null|
 |voter|bigint|foreign_key to Users, not null, unique on [voter, answer] and [voter, question] and [voter, comment] (a user can only vote once on an answer, etc)|
 |voted_answer|bigint|foreign_key to Answers|
+|direction|string|not null|
 |created_at|datetime|present|
 |updated_at|datetime|present|
   * Belongs_to Users
