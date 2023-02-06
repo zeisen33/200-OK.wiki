@@ -5,3 +5,5 @@ Welcome to the Full-Stack Project wiki!
   - [Features](https://github.com/zeisen33/Stack-Overflow/wiki/Feature-List)
 
   - [Schema](https://github.com/zeisen33/Stack-Overflow/wiki/Schema)
+  
+  - [Sample State](https://github.com/zeisen33/Stack-Overflow/wiki/Sample-State)
