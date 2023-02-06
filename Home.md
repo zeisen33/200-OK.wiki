@@ -7,3 +7,5 @@ Welcome to the Full-Stack Project wiki!
   - [Schema](https://github.com/zeisen33/Stack-Overflow/wiki/Schema)
   
   - [Sample State](https://github.com/zeisen33/Stack-Overflow/wiki/Sample-State)
+
+  - [Frontend Routes](https://github.com/zeisen33/Stack-Overflow/wiki/Frontend-Routes)
