@@ -76,6 +76,7 @@
 |id|bigint|primary key, not null|unique on [parent_answer, parent_question]|
 |commenter|bigint|foreign_key to Users, not null|
 |parent_question|bigint|foreign_key to Questions, not null|
+|body|string|not null, less than 255 characters|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
   * Belongs_to Users
