@@ -1,4 +1,4 @@
-* /
+* ==/
   * Splash
 * /users/login
   * SessionForm
@@ -13,4 +13,4 @@
 * /questions/ask
   * QuestionForm
 * /questions?sortQuery
-  * QuestionsIndex
+  * QuestionsIndex==
