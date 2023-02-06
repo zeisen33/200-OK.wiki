@@ -1,16 +1,16 @@
-* ==/
-  * Splash
-* /users/login
-  * SessionForm
-* /users/signup
-  * SignUpForm
-* /users/:id
-  * UsersShow
-* /search?searchQuery
-  * QuestionsIndex
-* /questions/:id
-  * QuestionShow
-* /questions/ask
-  * QuestionForm
-* /questions?sortQuery
-  * QuestionsIndex==
+* `/`
+  * `Splash`
+* `/users/login`
+  * `SessionForm`
+* `/users/signup`
+  * `SignUpForm`
+* `/users/:id`
+  * `UsersShow`
+* `/search?searchQuery`
+  * `QuestionsIndex`
+* `/questions/:id`
+  * `QuestionShow`
+* `/questions/ask`
+  * `QuestionForm`
+* `/questions?sortQuery`
+  * `QuestionsIndex`
