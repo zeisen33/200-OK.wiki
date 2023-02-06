@@ -1,6 +1,6 @@
 Welcome to the Full-Stack Project wiki!
 
-200 Ok. Live Link
+200 OK. Live Link
 
   - [Features](https://github.com/zeisen33/Stack-Overflow/wiki/Feature-List)
 
