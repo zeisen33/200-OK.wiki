@@ -9,3 +9,5 @@ Welcome to the Full-Stack Project wiki!
   - [Sample State](https://github.com/zeisen33/Stack-Overflow/wiki/Sample-State)
 
   - [Frontend Routes](https://github.com/zeisen33/Stack-Overflow/wiki/Frontend-Routes)
+
+  - [Backend Routes](https://github.com/zeisen33/Stack-Overflow/wiki/Backend-Routes)
