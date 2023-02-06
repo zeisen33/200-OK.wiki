@@ -4,7 +4,7 @@
 ## API Endpoints
 
 ### users
-  * `SHOW /api/users/:id` - returns list of questions, answers, and comments from user
+  * `GET /api/users/` - returns list of questions, answers, and comments from user
   * `GET /api/users/:id` - returns specific user
   * `POST /api/users` - creates user
   * `PATCH /api/users/:id` - edits user
@@ -18,8 +18,8 @@
 
 ### questions
   * `GET /api/questions` - returns questions, for search
-  * `GET /api/questions/:id - returns specific question
-  * `POST /api/questions - creates question
+  * `GET /api/questions/:id` - returns specific question
+  * `POST /api/questions` - creates question
   * `PATCH /api/questions/:id` - edits question
   * `DELETE /api/questions/:id` - deletes question
 
