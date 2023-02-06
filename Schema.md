@@ -9,7 +9,7 @@
 |id|bigint|primary key, not null|
 |display name|string|unique, not null, indexed|
 |email|string|unique, not null, contains '@' and '.' somewhere after it|
-|password_digest|string|present|
+|password_digest|string|not null|
 |session_token|string|not null, unique, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
