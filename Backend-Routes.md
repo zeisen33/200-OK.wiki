@@ -5,8 +5,8 @@
 
 ### users
   * `SHOW /api/users/:id` - returns list of questions, answers, and comments from user
-  * `GET /api/users/:id - returns specific user
-  * `POST /api/users - creates user
+  * `GET /api/users/:id` - returns specific user
+  * `POST /api/users` - creates user
   * `PATCH /api/users/:id` - edits user
   * `DELETE /api/users/:id` - deletes user
 
