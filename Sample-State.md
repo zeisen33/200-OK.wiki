@@ -37,7 +37,7 @@
         direction: up
          }
        }
-  },
+     },
   errors: {
     signIn: ['Must be signed in to vote']
       },
