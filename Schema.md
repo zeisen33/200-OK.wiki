@@ -39,6 +39,7 @@
 |-----------|---------|-------|
 |id|bigint|primary key, not null|
 |answer_author|bigint|foreign key to Users, not null|
+|question_id|bigint|foreign key to Questions, not null
 |body|text|present, length > 1|
 |created_at|datetime|present|
 |updated_at|datetime|present|
@@ -59,26 +60,3 @@
 |updated_at|datetime|present|
   * Belongs_to Users
   * Belongs_to Answers
-
-
-### Solution
-|Column Name|Data Type|Details|
-|-----------|---------|-------|
-|id|bigint|primary key, not null|
-|parent_question|bigint|foreign_key to Questions, not null|
-|accepted_answer|bigint|foreign_key to Answers, not null|
-  * Belongs_to Answers
-  * Belongs_to Questions, through Answers
-
-
-### Comments
-|Column Name|Data Type|Details|
-|-----------|---------|-------|
-|id|bigint|primary key, not null|unique on [parent_answer, parent_question]|
-|commenter|bigint|foreign_key to Users, not null|
-|parent_question|bigint|foreign_key to Questions, not null|
-|body|string|not null, less than 255 characters|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-  * Belongs_to Users
-  * Belongs_to Questions
