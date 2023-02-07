@@ -40,7 +40,7 @@
   },
   errors: {
     solution: ['Only the question asker can mark a solution']
-      }
+      },
   session: { currentUserId: 3 } 
 }
 ```
