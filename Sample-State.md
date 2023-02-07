@@ -1,4 +1,4 @@
-```
+```javascript
 {
   entities: {
     users: {
@@ -29,26 +29,12 @@
         questionId: 1
          }
        }, 
-    comments: {
-      1: {
-        id: 1,
-        commenterId: 1,
-        body: 'Thank you so much!',
-        parent_questionId: 1
-         }
-       }
     votes: {
       1: {
         id: 1,
         voterId: 2,
         votedAnswerId: 1,
         direction: up
-         }
-       },
-    solutions: {
-        id: 1,
-        parentQuestionId: 1,
-        acceptedAnswerId: 1
          }
        }
   },
