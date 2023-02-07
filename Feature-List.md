@@ -19,7 +19,6 @@
 ### 4. Answers (Week 1 day 5 - weekend)
   * Signed in users can answer questions. Answers have a long text body and can include code snippets.
   * Answers can be read by anyone, up or down voted by anyone signed in, and created, updated, and deleted by the creating user (CRUD).
-  * Answers can be accepted as the solution by the asking user. Every answer can have at most one solution.
   * Everyone can read answers. The answer creator can also update and delete the answer (CRUD)
 ### 5. Search Bar (Week 2 day 1 - day 3)
   * Users, signed in or not, can read any question. Users can use the search bar to find relevant questions.
@@ -33,5 +32,6 @@
 ### 7. Production ReadMe (Week 2 day 5)
 ### Possible extras:
 1. Users can comment on questions and answers (CRUD)
-2. Users can include tags on their questions (CRUD), and can search questions by tag.
-3. Users can vote on comments (CRUD)
+2. Answers can be accepted as the solution by the asking user. Every answer can have at most one solution.
+3. Users can include tags on their questions (CRUD), and can search questions by tag.
+4. Users can vote on comments (CRUD)
