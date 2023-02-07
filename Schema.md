@@ -16,8 +16,6 @@
   * Has_many Questions
   * Has_many Answers
   * Has_many Votes
-  * Has_one Solution, through Answers
-  * Has_many Comments
 
 
 ### Questions
@@ -31,7 +29,6 @@
 |updated_at|datetime|not null|
   * Belongs_to Users
   * Has_many Answers
-  * Has_many Comments
 
 
 ### Answers
@@ -46,7 +43,6 @@
   * Belongs_to Questions
   * Belongs_to Users
   * Has_many Votes
-  * Has_one Solution
 
 
 ### Votes
