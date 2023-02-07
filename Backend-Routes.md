@@ -25,7 +25,7 @@
   * `GET /api/answers/:id` - returns specific answer
   * `POST /api/answers` - creates answer
   * `PATCH /api/answers/:id` - edits answer
-  * `DELETE /api/answers/:id - deletes answer
+  * `DELETE /api/answers/:id` - deletes answer
 
 ### votes
   * `GET /api/votes` - returns votes, for question show page
