@@ -39,8 +39,12 @@
        }
   },
   errors: {
-    solution: ['Only the question asker can mark a solution']
+    signIn: ['Must be signed in to vote']
       },
-  session: { currentUserId: 3 } 
+  session: { currentUserId: 3 },
+  ui: {
+    loading: true,
+    modal: false
+      } 
 }
 ```
