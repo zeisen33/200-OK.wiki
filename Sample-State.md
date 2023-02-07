@@ -4,11 +4,13 @@
     users: {
       1: {
         id: 1,
-        display_name: ruby_guru
+        displayName: ruby_guru,
+        email: rubyguru47@aol.com
        },
       2: {
         id: 2,
-        display_name: javascript_genius
+        displayName: javascript_genius,
+        email: jgenius@msn.com
        }
       },
     questions: {
@@ -23,7 +25,8 @@
       1: {
         id: 1,
         answer_authorId: 1,
-        body: 'use "#{}" inside double quotes'
+        body: 'use "#{}" inside double quotes',
+        questionId: 1
          }
        }, 
     comments: {
@@ -38,14 +41,14 @@
       1: {
         id: 1,
         voterId: 2,
-        voted_answerId: 1,
+        votedAnswerId: 1,
         direction: up
          }
        },
     solutions: {
         id: 1,
-        parent_questionId: 1,
-        accepted_answerId: 1
+        parentQuestionId: 1,
+        acceptedAnswerId: 1
          }
        }
   },
