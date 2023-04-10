@@ -22,10 +22,11 @@
   * `DELETE /api/questions/:id` - deletes question
 
 ### answers
-  * `GET /api/answers/:id` - returns specific answer
-  * `POST /api/answers` - creates answer
-  * `PATCH /api/answers/:id` - edits answer
-  * `DELETE /api/answers/:id` - deletes answer
+  * `GET /api/questions/:question_id/answers/:id` - returns specific answer
+  * `GET /api/questions/:question_id/answers` - returns all answers to a question
+  * `POST /api/questions/:question_id/answers` - creates answer
+  * `PATCH /api/questions/:question_id/answers/:id` - edits answer
+  * `DELETE /api/questions/:question_id/answers/:id` - deletes answer
 
 ### votes
   * `GET /api/votes` - returns votes, for question show page
